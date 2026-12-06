@@ -1,0 +1,6 @@
+{
+  "name": "Free SmartMail",
+  "description": "Free bulk email sender for up to 100 recipients per campaign with Gmail integration, attachment support, scheduling, automatic follow-ups, and Mailtrack-style open and click tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
